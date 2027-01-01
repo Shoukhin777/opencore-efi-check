@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "name": "opencore-efi-check",
+  "title": "OpenCore EFI Check",
+  "summary": "Checks an OpenCore EFI folder before you restart: missing files, kexts in the wrong order, leftover sample values, and settings that do not fit your macOS version.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example --macos 26",
+    "inputs": "An EFI folder with a config.plist",
+    "outputs": "A list of errors, warnings and notes",
+    "limitations": "It does not replace ocvalidate, which checks every setting against the OpenCore version. It cannot know your hardware, so a clean result does not promise a start."
+  },
+  "source_files": [
+    "efi.py",
+    "make_example.py",
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "macos",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "opencore-efi",
+    "config-plist",
+    "kext",
+    "validator",
+    "bootloader"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  }
+}

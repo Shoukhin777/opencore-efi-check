@@ -1,0 +1,12 @@
+# OpenCore EFI Check
+
+> Checks an OpenCore EFI folder before you restart: missing files, kexts in the wrong order, leftover sample values, and settings that do not fit your macOS version.
+
+- README.md
+- efi.py
+- make_example.py
+- tool.py
+- test_tool.py
+
+Limits: It does not replace ocvalidate, which checks every setting against the OpenCore version. It cannot know your hardware, so a clean result does not promise a start.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
